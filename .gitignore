@@ -1,0 +1,9 @@
+vehicles.csv
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Futuristic_Car_Price_Predictor_v3/node_modules/
+Futuristic_Car_Price_Predictor_v3/dist/
+used-car-api/__pycache__/
+
